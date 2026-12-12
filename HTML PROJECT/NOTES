@@ -1,0 +1,37 @@
+7 SEPARATE HTMLS Websites
+
+HOME - Eye catching and looks like a store page
+ABOUT - Company story and information
+SHOP - display all products 
+PRODUCT 1 - item 1
+PRODUCT 2 - item 2
+PRODUCT 3 - item 3
+CONTACT - contact form and contact info
+
+Global < HEADER & FOOTER > using JavaScript or jQuery
+
+No inline CSS
+
+Comment Code 
+
+Validate with W3C
+
+
+Nav Bar will need to ref the HTML pages to link to. (dont target blank since the navagation should be smooth and not open extra pages).
+
+each page should have the same header that displays the retro stores name and the nav bar elements 
+ex.
+ RETRO RELOAD ------------------------------------ HOME --- ABOUT --- SHOP --- CONTACT
+
+
+1 CSS STYLESHEET CAN TARGET EVERYTHING
+
+NAV BAR SHOULD BE A PRESENT ELEMENT IN ALL 7 PAGES using a global javascript header
+
+Shop should then include 3 of its own HTMLS : p1,p2,p3 product 1,2,3 and maybe display the item img and its price below it
+
+
+Maybe make a footer that makes a form : EX. Any Questions: (TEXT BOX)
+                                            (Smaller link to Contact here)
+                                            EST. 2026 RETRO REWIND
+
