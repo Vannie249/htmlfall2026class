@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--Type of Document-->
-
+<html lang="en"> <!--Language of Document-->
 <!--(SHOP PAGE HTML)-->
 
 
@@ -14,33 +14,67 @@
 <meta name="description" content="Retro Rewind Product SHOP Website"> <!--DESCRIPTION-->
 <meta name="robots" content="noindex, nofollow"> <!--NO IN NOFOLLOW-->
 
+<!--LINK TO HEADER AND FOOTER SCRIPTS, THIS WILL BE INSERTED INTO ANYWHERE THERE IS AN HTML-->
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
 </head>
 
 <!--End of meta data -------------------------------------------------------------------------------->
 
+<body>
 
 <!--UNIVERSAL SITE NAVBAR HEADER FOR MY PROJECT------------------------------------------------------>
 
-<header>
-  
-    <nav class="navbar"> <!--Targets the whole item of the navbar -->
+  <global-header></global-header>
 
-    <!--Separate my main logo from my other text links, so I can place them like this -->
-    <!--   (LOGO/HOME BUTTON)           (SHOP) --- (ABOUT) --- (CONTACT)  -->
+  <!-- NEW ELEMENTS PAST THIS POINT --------------------------------------------------------------------->
 
-    <a href="index.html" class="Brand Logo">
-      <img src="img\retro_rewind-ai_logo.jpg" alt="Retro Rewind - Home">
-    </a>
+ <main class="main-content">
+      <h1>TAKE A LOOK AT OUR CURRENT SELECTION:</h1>
 
-    
-    <ul class="nav-links"> <!--TEXT LINKS -->
-      <li><a href="about.html">About</a></li> <!--Targets the "about" page for html-->
-      <li><a href="shop.html">Shop</a></li> <!--Targets the "shop" page for html-->
-      <li><a href="contact.html">Contact</a></li> <!--Targets the "contact" page for html-->
-    </ul>
+      <section class="product-grid"> <!-- Product Grid Section Target -->
+        <!-- Product 1 -->
+        <div class="product-item1">
+          <h2 class="product-title1">Atari 7800</h2> <!-- Product Title is outside the box -->
+          <article class="product-card1"> <!-- Product Card BOX -->
+            <a href="p1.html" class="atari7800-link">
+              <img src="img\Atari_7800_with_cartridge_and_controller.jpg" alt="Atari 7800">
+            </a>
+            <span class="price-tag">$150</span> <!-- PRICE TAG -->
+          </article>
+        </div>
 
-  </nav>
+        <!-- Product 2 -->
+        <div class="product-item2"> 
+          <h2 class="product-title2">Galaga 7800</h2> <!-- Product Title is outside the box -->
+          <article class="product-card2"> <!-- Product Card BOX -->
+            <a href="p2.html" class="Galaga-link">
+              <img src="img\galaga_game.avif" alt="Galaga 7800">
+            </a>
+            <span class="price-tag">$50</span> <!--PRICE TAG -->
+          </article>
+        </div>
 
-</header>
+        <!-- Product 3 -->
+        <div class="product-item3">
+          <h2 class="product-title3">CX40 Wireless Atari Controller</h2> <!-- Product Title is outside the box -->
+          <article class="product-card3"> <!-- Product Card BOX -->
+            <a href="p3.html" class="CX40-link">
+              <img src="img\CX40_-Wireless-Product-1-animation.jpg" alt="CX40 Wireless Atari Controller">
+            </a>
+            <span class="price-tag">$40</span> <!--PRICE TAG -->
+          </article>
+        </div>
+      </section>
+    </main>
 
-<!-- NEW ELEMENTS PAST THIS POINT --------------------------------------------------------------------->
+ <!--UNIVERSAL SITE FOOTER FOR MY PROJECT------------------------------------------------------>
+    <global-footer></global-footer>
+    <!---->
+
+</body>
+
+</html> 
+
+<!--SHOP PAGE ENDS HERE-->
