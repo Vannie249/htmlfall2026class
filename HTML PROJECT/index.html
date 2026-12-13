@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <!--Type of Document-->
+<html lang="en"> <!--Language of Document-->
 
 <!--(HOME PAGE HTML)-->
-
 
 <!--Start of meta data -------------------------------------------------------------------------------->
 
@@ -14,6 +14,10 @@
 <meta name="description" content="Retro Rewind Product Home Website"> <!--DESCRIPTION-->
 <meta name="robots" content="noindex, nofollow"> <!--NO IN NOFOLLOW-->
 
+<!--LINK TO HEADER AND FOOTER SCRIPTS, THIS WILL BE INSERTED INTO ANYWHERE THERE IS AN HTML-->
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
 </head>
 
 <!--End of meta data -------------------------------------------------------------------------------->
@@ -22,27 +26,7 @@
 <!--UNIVERSAL SITE NAVBAR HEADER FOR MY PROJECT------------------------------------------------------>
 <body>
 
-  <header>
-  
-    <nav class="navbar"> <!--Targets the whole item of the navbar -->
-
-    <!--Separate my main logo from my other text links, so I can place them like this -->
-      <!--   (LOGO/HOME BUTTON)           (SHOP) --- (ABOUT) --- (CONTACT)  -->
-
-    <a href="index.html" class="Brand Logo">
-      <img src="img\retro_rewind-ai_logo.jpg" alt="Retro Rewind - Home">
-    </a>
-
-    
-    <ul class="nav-links"> <!--TEXT LINKS -->
-      <li><a href="about.html">About</a></li> <!--Targets the "about" page for html-->
-      <li><a href="shop.html">Shop</a></li> <!--Targets the "shop" page for html-->
-      <li><a href="contact.html">Contact</a></li> <!--Targets the "contact" page for html-->
-    </ul>
-
-  </nav>
-
-  </header>
+   <global-header></global-header>
 
   <!-- NEW ELEMENTS PAST THIS POINT (MAIN)--------------------------------------------------------------------->
  
@@ -77,30 +61,36 @@
       <h1>YOUR ANTIQUE COLLECTABLE ONE STOP SHOP</h1> <!--LARGEST TEXT MOTTO TO LOWER BREAKDOWNS H1 to H2 -->
     </section>
 
+    <section class ="services-intro">
+      <h2>OUR SERVICES</h2>
+    </section>
+
     <!-- 3-Column Services Grid -->
     <section class="services-grid">
-      <div class="service-card">
+      <div class="service-buy">
         <h2>WE BUY</h2>
-        <img src="img1.jpg" alt="Vintage items and antiques we buy">
+        <img src="img\webuy_img_orig.jpg" alt="Vintage items and antiques we buy">
       </div>
 
-      <div class="service-card">
-        <h2>WE FIX</h2>
-        <img src="img2.jpg" alt="Antique repair and restoration services">
+      <div class="service-fix">
+        <h2>FIX</h2>
+        <img src="img\fix_img.jpg" alt="Antique repair and restoration services">
       </div>
 
-      <div class="service-card">
-        <h2>WE SELL</h2>
-        <img src="img3.jpg" alt="Curated antiques and collectables for sale">
+      <div class="service-sell">
+        <h2>AND SELL</h2>
+        <img src="img\we_sell.jpg" alt="Curated antiques and collectables for sale">
       </div>
     </section>
+
+
   </main>
-
-  <footer>
-    <p>EST. 2026</p>
-  </footer>
-
-
-
+<!--UNIVERSAL SITE FOOTER FOR MY PROJECT------------------------------------------------------>
+<global-footer></global-footer>
+<!---->
 
 </body>
+<!--END OF HTML-->
+</html>
+
+<!--END OF HOME PAGE HTML-->
