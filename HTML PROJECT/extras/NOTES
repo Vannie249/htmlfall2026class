@@ -1,3 +1,7 @@
+
+ALL NOTES ARE SUBJECT TO CHANGE OVER THE PROJECT.
+
+
 7 SEPARATE HTMLS Websites
 
 HOME - Eye catching and looks like a store page
@@ -31,7 +35,19 @@ NAV BAR SHOULD BE A PRESENT ELEMENT IN ALL 7 PAGES using a global javascript hea
 Shop should then include 3 of its own HTMLS : p1,p2,p3 product 1,2,3 and maybe display the item img and its price below it
 
 
-Maybe make a footer that makes a form : EX. Any Questions: (TEXT BOX)
+Maybe make a footer that like this : EX. Any Questions: (TEXT BOX)
                                             (Smaller link to Contact here)
                                             EST. 2026 RETRO REWIND
+------------------------------------------------------------------------------------------------
+CHECKLIST:
 
+HTML:
+
+HOME/INDEX - DONE
+SHOP - DONE
+CONTACT - DONE 
+ABOUT - DONE                !! ALL 7 HTML PAGES COMPLETE - ENTER CSS
+P1- DONE
+P2 - DONE 
+P3 - DONE
+-------------------------------------------------------------------------------------------------
