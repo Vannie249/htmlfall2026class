@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!--Type of Document-->
-
+<html lang="en"> <!--Language of Document-->
 <!--(CONTACT PAGE HTML)-->
 
 
@@ -14,33 +14,64 @@
 <meta name="description" content="Retro Rewind Product Contact Website"> <!--DESCRIPTION-->
 <meta name="robots" content="noindex, nofollow"> <!--NO IN NOFOLLOW-->
 
+<!--LINK TO HEADER AND FOOTER SCRIPTS, THIS WILL BE INSERTED INTO ANYWHERE THERE IS AN HTML-->
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
 </head>
+
 
 <!--End of meta data -------------------------------------------------------------------------------->
 
+<body>
 
-<!--UNIVERSAL SITE NAVBAR HEADER FOR MY PROJECT------------------------------------------------------>
+  <!--UNIVERSAL SITE NAVBAR HEADER FOR MY PROJECT------------------------------------------------------>
 
-<header>
+  <global-header></global-header>
+
+  <!-- NEW ELEMENTS PAST THIS POINT --------------------------------------------------------------------->
+  <main>
+    <h1>Contact Us</h1>
+    <p>Have questions or feedback? We'd love to hear from you!</p>
+    <p>Looking to sell or fix your retro items? Get in touch with us!</p>
   
-    <nav class="navbar"> <!--Targets the whole item of the navbar -->
 
-    <!--Separate my main logo from my other text links, so I can place them like this -->
-    <!--   (LOGO/HOME BUTTON)           (SHOP) --- (ABOUT) --- (CONTACT)  -->
-
-    <a href="index.html" class="Brand Logo">
-      <img src="img\retro_rewind-ai_logo.jpg" alt="Retro Rewind - Home">
-    </a>
-
+      <!-- CONTACT FORM -------------------------------------------------------------------------------------->
     
-    <ul class="nav-links"> <!--TEXT LINKS -->
-      <li><a href="about.html">About</a></li> <!--Targets the "about" page for html-->
-      <li><a href="shop.html">Shop</a></li> <!--Targets the "shop" page for html-->
-      <li><a href="contact.html">Contact</a></li> <!--Targets the "contact" page for html-->
-    </ul>
+      <section class="contact-section"> <!-- Target for the contact form -->
+        
+        <h2>Contact Form:</h2>
+        
+        <form class="contact-form" action="#" method="POST"> <!-- Target form submission -->
+          
+          <!-- Form fields for name, email, and message ---------------------------------->
+          <div class="form-group">
+            <label for="name">Name:</label> <!-- Label for the name input -->
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
 
-  </nav>
+          <div class="form-group">
+            <label for="email">Email:</label> <!-- Label for the email input -->
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
 
-</header>
+          <div class="form-group">
+            <label for="message">Message:</label> <!-- Label for the message textarea -->
+            <textarea id="message" name="message" rows="1" placeholder="Write your message..." required></textarea>
+          </div>
 
-<!-- NEW ELEMENTS PAST THIS POINT --------------------------------------------------------------------->
+          <button type="submit">Send Message</button>
+        <!-------------------------------------------------------------------------------->
+
+        </form>
+
+      </section>
+
+    <!--UNIVERSAL SITE FOOTER FOR MY PROJECT------------------------------------------------------>
+    <global-footer></global-footer>
+    <!---->
+  </main>
+
+</body>
+
+<!--End of Contact HTML Document-------------------------------------------------------------------------------->
