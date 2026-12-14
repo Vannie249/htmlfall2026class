@@ -1,0 +1,636 @@
+/* =========================================================
+   RETRO REWIND - STYLESHEET TARGET MAP
+   ========================================================= */
+
+/* ---------- Global reset and base elements ---------- */
+
+* { 
+  box-sizing: border-box;
+}
+
+html {
+  /* Add the global font size, text size behavior, and scroll behavior here. */
+}
+
+body {
+  /* Add the page background, default font, text color, and page margin here. */
+  margin: 0;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100vw;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  /* Add the shared main-content width and spacing here. */
+  width: 100%;
+  max-width: 100vw;
+  background-color: #f2f0eb;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  /* Add shared link color and decoration here. */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  /* Add shared heading and paragraph defaults here. */
+}
+
+h1,
+.hero-welcome {
+  font-family: "Monoton", cursive;
+  font-weight: 400;
+  color: #c642bb;
+  text-align: center;
+  word-spacing: 0.15em;
+}
+
+ul,
+ol {
+  /* Add shared list defaults here. */
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+
+/* ---------- Custom header element ---------- */
+
+global-header {
+  display: block;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+global-header header {
+  display: block;
+  width: 100%;
+}
+
+global-header .navbar {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  height: 160px;
+  border: 2px solid #000000;
+  background-color: #0d1323;
+  box-sizing: border-box;
+}
+
+
+global-header .Logo {
+  display: flex;
+  flex: 0 0 auto;
+  height: 100%;
+  border-right: 2px solid #000000;
+}
+
+global-header .navbar .Logo img {
+  height: 100%;
+  width: auto;
+  display: block;
+  object-fit: contain;
+}
+
+global-header .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex: 1;
+  list-style: none;
+  min-width: 0;
+  gap: 30px;
+  margin: 0;
+  padding: 0 35px;
+  font-size: 3rem;
+}
+
+global-header .nav-links li {
+  /* Each navigation list item */
+}
+
+global-header .nav-links a {
+  text-decoration: none;
+  color: #c642bb;
+  transition: color 0.3s ease;
+  white-space: nowrap;
+}
+
+global-header .nav-links a:hover,
+global-header .nav-links a:focus-visible {
+  color: #ffffff;
+}
+
+
+/* ---------- Custom footer element ---------- */
+
+global-footer {
+  display: block;
+  width: 100%;
+  margin-top: auto;
+}
+
+global-footer footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 140px;
+  padding: 24px 20px;
+  border-top: 2px solid #000000;
+  background-color: #0d1323;
+  color: #ffffff;
+  text-align: center;
+}
+
+global-footer footer > p {
+  margin: 0;
+}
+
+global-footer footer nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+global-footer footer nav p {
+  margin: 0;
+}
+
+global-footer footer nav a {
+  color: #c642bb;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+
+
+/* ---------- Home page ---------- */
+
+.hero {
+  display: flow-root;
+  background-color: #0d1323;
+}
+
+.hero-welcome {
+  text-align: center;
+}
+
+.hero-welcome,
+.hero h1 {
+  font-size: 3.2rem;
+}
+
+.services-intro {
+  display: flow-root;
+  background-color: #a8c3d6;
+}
+
+.services-intro h2 {
+  font-family: "Bungee", cursive;
+  font-weight: 400;
+  color: #0d1323;
+  text-align: center;
+  font-size: 2.4rem;
+  letter-spacing: 0.04em;
+  word-spacing: 0.18em;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  background-color: #0d1323;
+}
+
+.service-buy,
+.service-fix,
+.service-sell {
+  min-width: 0;
+  width: 100%;
+}
+
+.service-buy h2,
+.service-fix h2,
+.service-sell h2 {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 500;
+  color: #c98745;
+  letter-spacing: 0.08em;
+  text-align: center;
+  font-size: 2.4rem;
+}
+
+.service-buy img,
+.service-fix img,
+.service-sell img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.service-buy img {
+  /* Buy image */
+}
+
+.service-fix img {
+  /* Fix image */
+}
+
+.service-sell img {
+  /* Sell image */
+}
+
+
+/* ---------- Shop page ---------- */
+
+.main-content {
+  /* Main shop page wrapper */
+}
+
+.main-content > h1 {
+  /* "TAKE A LOOK AT OUR CURRENT SELECTION:" */
+}
+
+.product-grid {
+  /* Product cards grid/container */
+}
+
+.product-item1,
+.product-item2,
+.product-item3 {
+  /* Shared target for each shop product item */
+}
+
+.product-title1,
+.product-title2,
+.product-title3 {
+  /* Shared target for all product titles outside the cards */
+}
+
+.product-title1 {
+  /* Atari 7800 title */
+}
+
+.product-title2 {
+  /* Galaga 7800 title */
+}
+
+.product-title3 {
+  /* CX40 Wireless Atari Controller title */
+}
+
+.product-card1,
+.product-card2,
+.product-card3 {
+  /* Shared target for all product card boxes */
+}
+
+.product-card1 {
+  /* Atari 7800 card */
+}
+
+.product-card2 {
+  /* Galaga 7800 card */
+}
+
+.product-card3 {
+  /* CX40 controller card */
+}
+
+.atari7800-link,
+.Galaga-link,
+.CX40-link {
+  /* Shared target for product image links */
+}
+
+.atari7800-link img,
+.Galaga-link img,
+.CX40-link img {
+  /* Shared target for product card images */
+}
+
+.atari7800-link {
+  /* Atari 7800 image link */
+}
+
+.Galaga-link {
+  /* Galaga 7800 image link */
+}
+
+.CX40-link {
+  /* CX40 controller image link */
+}
+
+.price-tag {
+  /* Shared target for $150, $50, and $40 */
+}
+
+
+/* ---------- Product detail pages ---------- */
+
+.page-wrapper {
+  /* Product detail page wrapper */
+}
+
+.product-detail {
+  /* Main product detail container */
+}
+
+.product-heading {
+  /* Product name heading on all detail pages */
+}
+
+.product-main-row {
+  /* Product image and sidebar row */
+}
+
+.product-image-box {
+  /* Product detail image container */
+}
+
+.product-image-box img {
+  /* Product detail image */
+}
+
+.product-sidebar {
+  /* Add-to-cart and price container */
+}
+
+.add-to-cart-btn {
+  /* Shared Add to Cart button */
+}
+
+.add-to-cart-btn:hover,
+.add-to-cart-btn:focus {
+  /* Add-to-cart hover/focus states */
+}
+
+.price-box {
+  /* Shared product price box */
+}
+
+.product-description {
+  /* Shared target for all product description paragraphs */
+}
+
+
+/* ---------- About page ---------- */
+
+.about-intro {
+  /* About Us introduction section */
+}
+
+.about-intro h1 {
+  font-size: 3.2rem;
+}
+
+.about-intro p {
+  font-family: "Orbitron", sans-serif;
+  text-align: center;
+  font-size: 1.25rem;
+}
+
+.about-services {
+  font-family: "Orbitron", sans-serif;
+  text-align: center;
+}
+
+.about-services h2 {
+  /* "OUR SERVICES" heading */
+}
+
+.about-services ul {
+  list-style-position: inside;
+  padding: 0;
+}
+
+.about-services li {
+  /* Each service list item */
+}
+
+.about-services strong {
+  /* "We Buy", "We Fix", and "We Sell" labels */
+}
+
+.about-mission {
+  font-family: "Orbitron", sans-serif;
+  text-align: center;
+}
+
+.about-mission h2 {
+  /* "OUR MISSION" heading */
+}
+
+.about-mission p {
+  /* Mission paragraph */
+}
+
+.about-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ---------- Contact page ---------- */
+
+.contact-page {
+  text-align: center;
+}
+
+.contact-page > p {
+  font-family: "Audiowide", sans-serif;
+  font-size: 1.1rem;
+}
+
+main > h1 {
+  /* Contact page "Contact Us" heading */
+}
+
+main > p {
+  /* Introductory contact text paragraphs */
+}
+
+.contact-section {
+  /* Contact form section */
+}
+
+.contact-image {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.contact-section h2 {
+  font-family: "Monoton", cursive;
+  font-weight: 400;
+  color: #c642bb;
+  word-spacing: 0.12em;
+}
+
+.contact-form {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.1rem;
+}
+
+.form-group {
+  /* Shared target for name, email, and message field groups */
+}
+
+.form-group label {
+  /* Name, Email, and Message labels */
+}
+
+#name,
+#email,
+#message {
+  text-align: left;
+}
+
+#name {
+  /* Name text input */
+}
+
+#email {
+  margin-bottom: 24px;
+}
+
+#message {
+  display: block;
+  width: 80%;
+  max-width: 600px;
+  margin: 8px auto 0;
+  text-align: left;
+}
+
+.form-group label[for="message"] {
+  display: block;
+  text-align: center;
+}
+
+#name:focus,
+#email:focus,
+#message:focus {
+  /* Contact field focus state */
+}
+
+.contact-form button,
+.contact-form button[type="submit"] {
+  margin-bottom: 24px;
+}
+
+.contact-form button:hover,
+.contact-form button:focus {
+  /* Submit button hover/focus states */
+}
+
+
+/* ---------- Responsive layouts ---------- */
+
+@media (max-width: 768px) {
+  .hero-welcome,
+  .hero h1,
+  .about-intro h1 {
+    font-size: 2.56rem;
+  }
+
+  .services-intro h2,
+  .service-buy h2,
+  .service-fix h2,
+  .service-sell h2 {
+    font-size: 1.92rem;
+  }
+
+  global-header .navbar {
+    height: 110px;
+  }
+
+  global-header .Logo {
+    max-width: 32%;
+  }
+
+  global-header .navbar .Logo img {
+    width: 100%;
+  }
+
+  global-header .nav-links {
+    justify-content: space-evenly;
+    gap: 18px;
+    padding: 0 24px;
+    font-size: 1.75rem;
+  }
+
+  global-footer footer {
+    min-height: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-welcome,
+  .hero h1,
+  .about-intro h1 {
+    font-size: 2.2rem;
+  }
+
+  .services-intro h2,
+  .service-buy h2,
+  .service-fix h2,
+  .service-sell h2 {
+    font-size: 1.65rem;
+  }
+
+  global-header .navbar {
+    height: 84px;
+  }
+
+  global-header .Logo {
+    max-width: 34%;
+  }
+
+  global-header .nav-links {
+    gap: 6px;
+    padding: 0 8px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  html {
+    font-size: 20px;
+  }
+
+  global-header .navbar {
+    height: 200px;
+  }
+
+  global-footer footer {
+    min-height: 180px;
+    padding: 32px 28px;
+    font-size: 1.25rem;
+  }
+}
