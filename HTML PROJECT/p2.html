@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--Type of Document-->
 <html lang="en"> <!--Language of Document-->
-<!--(SHOP PAGE HTML)-->
+<!-- Galaga product page -->
 
 
 <!-- Start of metadata -->
@@ -10,8 +10,8 @@
 
 <meta charset="utf-8"> <!--STANDARD ENCODING-->
 <meta name="viewport" content="width=device-width, initial-scale=1"> <!--DEFAULTS-->
-<title>Retro Rewind Shop</title> <!--TITLE-->
-<meta name="description" content="Retro Rewind Product SHOP Website"> <!--DESCRIPTION-->
+<title>Retro Rewind Galaga</title> <!--TITLE-->
+<meta name="description" content="Retro Rewind Galaga product page"> <!--DESCRIPTION-->
 <meta name="robots" content="noindex, nofollow"> <!--NO IN NOFOLLOW-->
 <link rel="stylesheet" href="css/style.css">
 
@@ -24,98 +24,45 @@
 <script src="header.js" defer></script>
 <script src="footer.js" defer></script>
 
+
 </head>
 
 <!-- End of metadata -->
 
 <body>
 
-<!-- Universal site navbar header -->
+  <!-- Universal site navbar header -->
 
   <global-header></global-header>
 
   <!-- Main page content begins here -->
+   
+  <div class="page-wrapper"> <!-- Page Wrapper -->
+    <main class="product-detail"> <!-- Product Detail Section -->
+      <h1 class="product-heading galaga-product-heading">Galaga (Atari 7800)</h1>
 
- <main class="main-content">
-      <h1>TAKE A LOOK AT OUR CURRENT SELECTION:</h1>
-
-      <div class="product-grid">
-        <!-- Product 1 -->
-        <div class="product-item1">
-          <article class="product-card1"> <!-- ATARI GOES HERE name, description, price,img -->
-            <div class="product-info">
-              <div class="product-info-box">
-                <span class="product-label">Product Name</span>
-                <h2 class="product-title1">Atari 7800</h2>
-              </div>
-              <div class="product-info-box product-description-box">
-                <span class="product-label">Description</span>
-                <p>The Atari 7800 is a classic home console, backward compatible with Atari 2600 games and known for its library of retro favorites.</p>
-              </div>
-              <div class="product-info-box product-price-box">
-                <span class="product-label">Price</span>
-                <span class="price-tag">$150</span>
-              </div>
-            </div>
-            <a href="p1.html" class="atari7800-link product-image-link">
-              <img src="img/Atari_7800_with_cartridge_and_controller.jpg" alt="Atari 7800">
-            </a>
-          </article>
+      <div class="product-main-row"> <!-- Product Main Row -->
+        <div class="product-image-box"> 
+          <img src="img/galaga_game.avif" alt="Galaga 7800"> 
         </div>
 
-        <!-- Product 2 -->
-        <div class="product-item2">
-          <article class="product-card2"> <!-- GALAGA GOES HERE name, description, price,img -->
-            <div class="product-info">
-              <div class="product-info-box">
-                <span class="product-label">Product Name</span>
-                <h2 class="product-title2">Galaga 7800</h2>
-              </div>
-              <div class="product-info-box product-description-box">
-                <span class="product-label">Description</span>
-                <p>Play the classic arcade shooter Galaga on Atari 7800, with iconic gameplay and enhanced graphics and sound.</p>
-              </div>
-              <div class="product-info-box product-price-box">
-                <span class="product-label">Price</span>
-                <span class="price-tag">$50</span>
-              </div>
-            </div>
-            <a href="p2.html" class="Galaga-link product-image-link">
-              <img src="img/galaga_game.avif" alt="Galaga 7800">
-            </a>
-          </article>
-        </div>
-
-        <!-- Product 3 -->
-        <div class="product-item3">
-          <article class="product-card3"> <!-- CX40 WIRELESS ATARI CONTROLLER GOES HERE name, description, price,img -->
-            <div class="product-info">
-              <div class="product-info-box">
-                <span class="product-label">Product Name</span>
-                <h2 class="product-title3">CX40 Wireless Atari Controller</h2>
-              </div>
-              <div class="product-info-box product-description-box">
-                <span class="product-label">Description</span>
-                <p>The CX40 Wireless Controller offers a comfortable grip and responsive buttons for an immersive Atari 7800 experience.</p>
-              </div>
-              <div class="product-info-box product-price-box">
-                <span class="product-label">Price</span>
-                <span class="price-tag">$40</span>
-              </div>
-            </div>
-            <a href="p3.html" class="CX40-link product-image-link">
-              <img src="img/CX40_-Wireless-Product-1-animation.jpg" alt="CX40 Wireless Atari Controller">
-            </a>
-          </article>
+        <div class="product-sidebar"> <!-- Product Sidebar for cart and price -->
+          <div class="price-box">$50.00</div>
+          <button type="button" class="add-to-cart-btn">ADD TO CART</button>
         </div>
       </div>
-    </main>
 
- <!-- Universal site footer -->
+      <h2 class="product-description-heading">Description:</h2>
+      <p class="product-description">Galaga 7800 is a classic arcade game that was ported to the Atari 7800 console. It features the iconic gameplay of the original arcade version with improved graphics and sound capabilities.</p>
+      <p class="product-description">Experience the thrill of the original Galaga arcade game on your Atari 7800, complete with enhanced visuals and audio.</p>
+      
+
+    </main>
+  </div>
+
+<!-- Universal site footer -->
     <global-footer></global-footer>
 
 </body>
-
-</html> 
-
-<!--SHOP PAGE ENDS HERE-->
+</html>
+<!-- End of Galaga (Atari 7800) page -->
