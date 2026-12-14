@@ -1,15 +1,11 @@
 /* =========================================================
-   RETRO REWIND - STYLESHEET TARGET MAP
+   RETRO REWIND - CSS STYLESHEET - RYAN VAN NIEKERK 
    ========================================================= */
 
 /* ---------- Global reset and base elements ---------- */
 
 * { 
-  box-sizing: border-box;
-}
-
-html {
-  /* Add the global font size, text size behavior, and scroll behavior here. */
+  box-sizing: border-box; /* Apply border-box sizing to all elements for consistent sizing */
 }
 
 body {
@@ -29,28 +25,14 @@ main {
   background-color: #f2f0eb;
 }
 
-img {
+img { /* Add the shared image width and spacing here. */
   max-width: 100%;
   height: auto;
   display: block;
 }
 
-a {
-  /* Add shared link color and decoration here. */
-}
-
 h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p {
-  /* Add shared heading and paragraph defaults here. */
-}
-
-h1,
-.hero-welcome {
+.hero-welcome { /* Add the shared heading font, color, and spacing here. */
   font-family: "Monoton", cursive;
   font-weight: 400;
   color: #c642bb;
@@ -58,13 +40,8 @@ h1,
   word-spacing: 0.15em;
 }
 
-ul,
-ol {
-  /* Add shared list defaults here. */
-}
-
 button,
-input,
+input, /* Add the shared button and input font, color, and spacing here. */
 textarea,
 select {
   font: inherit;
@@ -74,9 +51,9 @@ select {
 /* ---------- Custom header element ---------- */
 
 global-header {
-  display: block;
+  display: block; /* Make the custom header element behave like a block-level element */
   width: 100%;
-  position: sticky;
+  position: sticky; /* Make the header stick to the top of the viewport */
   top: 0;
   z-index: 1000;
 }
@@ -87,8 +64,8 @@ global-header header {
 }
 
 global-header .navbar {
-  display: flex;
-  align-items: stretch;
+  display: flex; /* Use flexbox to layout the navbar items */
+  align-items: stretch; /* stretch the navbar items to fill the height of the navbar */
   width: 100%;
   height: 160px;
   border: 2px solid #000000;
@@ -108,13 +85,13 @@ global-header .navbar .Logo img {
   height: 100%;
   width: auto;
   display: block;
-  object-fit: contain;
+  object-fit: contain; /* Ensure the logo image maintains its aspect ratio and fits within the container */
 }
 
 global-header .nav-links {
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
+  justify-content: space-evenly; /* Distribute the navigation links evenly across the available space */
   flex: 1;
   list-style: none;
   min-width: 0;
@@ -122,10 +99,6 @@ global-header .nav-links {
   margin: 0;
   padding: 0 35px;
   font-size: 3rem;
-}
-
-global-header .nav-links li {
-  /* Each navigation list item */
 }
 
 global-header .nav-links a {
@@ -136,7 +109,7 @@ global-header .nav-links a {
 }
 
 global-header .nav-links a:hover,
-global-header .nav-links a:focus-visible {
+global-header .nav-links a:focus-visible { /* Add hover and focus styles for navigation links , they can see when something is hovered */
   color: #ffffff;
 }
 
@@ -150,7 +123,7 @@ global-footer {
 }
 
 global-footer footer {
-  display: flex;
+  display: flex; /* Use flexbox to layout the footer content */
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -177,7 +150,7 @@ global-footer footer nav {
 }
 
 global-footer footer nav p {
-  margin: 0;
+  margin: 0; /* Remove default margin from paragraph elements inside the footer navigation */
 }
 
 global-footer footer nav a {
@@ -191,7 +164,7 @@ global-footer footer nav a {
 /* ---------- Home page ---------- */
 
 .hero {
-  display: flow-root;
+  display: flow-root; /* Use flow-root to contain floated elements and establish a new block formatting context */
   background-color: #0d1323;
 }
 
@@ -205,7 +178,7 @@ global-footer footer nav a {
 }
 
 .services-intro {
-  display: flow-root;
+  display: flow-root;/* same here */
   background-color: #a8c3d6;
 }
 
@@ -220,7 +193,7 @@ global-footer footer nav a {
 }
 
 .services-grid {
-  display: grid;
+  display: grid; /* Use CSS Grid to layout the service sections */
   grid-template-columns: minmax(0, 1fr);
   width: 100%;
   background-color: #0d1323;
@@ -253,157 +226,184 @@ global-footer footer nav a {
   height: auto;
 }
 
-.service-buy img {
-  /* Buy image */
-}
-
-.service-fix img {
-  /* Fix image */
-}
-
-.service-sell img {
-  /* Sell image */
-}
-
-
 /* ---------- Shop page ---------- */
 
 .main-content {
-  /* Main shop page wrapper */
+  font-size: 1.05rem;
 }
 
 .main-content > h1 {
-  /* "TAKE A LOOK AT OUR CURRENT SELECTION:" */
+  background-color: #0d1323;
+  font-size: 3.3rem;
+  padding: 0.25em 0;
+  margin-top: 0;
 }
 
 .product-grid {
-  /* Product cards grid/container */
+  display: grid; /* Use CSS Grid to layout the product sections */
+  gap: 2rem;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2rem;
 }
 
 .product-item1,
 .product-item2,
 .product-item3 {
-  /* Shared target for each shop product item */
+  min-width: 0;
+}
+
+.product-card1,
+.product-card2, /* All cards */
+.product-card3 {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); /* Use CSS Grid to layout the product image and information sections */
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.product-info {
+  display: grid;
+  grid-template-rows: auto minmax(140px, 1fr) auto;
+  gap: 0.5rem;
+}
+
+.product-info-box {
+  padding: 0;
+  text-align: left;
+}
+
+.product-label {
+  display: block; /* Make the product label a block-level element */
+  margin-bottom: 0.35rem;
+  color: #0d1323;
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
 .product-title1,
 .product-title2,
-.product-title3 {
-  /* Shared target for all product titles outside the cards */
+.product-title3 { /* All titles */
+  margin: 0;
+  color: #0d1323; 
+  font-family: "Audiowide", sans-serif;
+  font-size: 1.35rem;
 }
 
-.product-title1 {
-  /* Atari 7800 title */
+.product-description-box p {
+  margin: 0;
+  color: #0d1323;
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.15rem;
 }
 
-.product-title2 {
-  /* Galaga 7800 title */
+.product-price-box {
+  display: flex; /* Show the price box as a flex container */
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border: 2px solid #0d1323;
+  background-color: #ffffff;
+  padding: 0.75rem 1rem;
 }
 
-.product-title3 {
-  /* CX40 Wireless Atari Controller title */
-}
-
-.product-card1,
-.product-card2,
-.product-card3 {
-  /* Shared target for all product card boxes */
-}
-
-.product-card1 {
-  /* Atari 7800 card */
-}
-
-.product-card2 {
-  /* Galaga 7800 card */
-}
-
-.product-card3 {
-  /* CX40 controller card */
+.product-price-box .product-label {
+  margin: 0;
 }
 
 .atari7800-link,
-.Galaga-link,
+.Galaga-link, /* All product links */
 .CX40-link {
-  /* Shared target for product image links */
+  display: flex;
+  min-width: 0;
+  min-height: 280px;
+  align-items: center;
+  justify-content: center;
 }
 
 .atari7800-link img,
-.Galaga-link img,
+.Galaga-link img, /* All product images */
 .CX40-link img {
-  /* Shared target for product card images */
-}
-
-.atari7800-link {
-  /* Atari 7800 image link */
-}
-
-.Galaga-link {
-  /* Galaga 7800 image link */
-}
-
-.CX40-link {
-  /* CX40 controller image link */
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
 }
 
 .price-tag {
-  /* Shared target for $150, $50, and $40 */
+  color: #0d1323;
+  font-size: 1.3rem;
+  font-weight: 700;
 }
 
 
 /* ---------- Product detail pages ---------- */
 
-.page-wrapper {
-  /* Product detail page wrapper */
-}
-
 .product-detail {
-  /* Main product detail container */
+  background-color: #ffffff;
 }
 
-.product-heading {
-  /* Product name heading on all detail pages */
+.atari-product-heading,
+.galaga-product-heading, /* All product headings */
+.controller-product-heading {
+  font-size: 4rem;
 }
 
 .product-main-row {
-  /* Product image and sidebar row */
+  display: flex; /* Use flexbox to layout the main content row */
+  flex-direction: column;
+  gap: 1.5rem;
 }
 
 .product-image-box {
-  /* Product detail image container */
+  min-width: 0;
+  width: 100%;
 }
 
 .product-image-box img {
-  /* Product detail image */
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
 }
 
 .product-sidebar {
-  /* Add-to-cart and price container */
+  display: flex; /* Use flexbox to layout the sidebar content ie. price and add-to-cart button */
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  min-width: 0;
+  width: 100%;
 }
 
-.add-to-cart-btn {
-  /* Shared Add to Cart button */
-}
-
-.add-to-cart-btn:hover,
-.add-to-cart-btn:focus {
-  /* Add-to-cart hover/focus states */
+.add-to-cart-btn { /* button */
+  width: 100%; 
+  max-width: 520px;
+  min-height: 84px;
+  padding: 1.25rem;
+  font-size: 1.7rem;
 }
 
 .price-box {
-  /* Shared product price box */
+  width: 100%;
+  max-width: 520px;
+  padding: 1rem;
+  font-size: 2.4rem;
+  text-align: left;
 }
 
 .product-description {
-  /* Shared target for all product description paragraphs */
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.product-description-heading {
+  font-family: "Orbitron", sans-serif;
 }
 
 
 /* ---------- About page ---------- */
-
-.about-intro {
-  /* About Us introduction section */
-}
 
 .about-intro h1 {
   font-size: 3.2rem;
@@ -420,34 +420,18 @@ global-footer footer nav a {
   text-align: center;
 }
 
-.about-services h2 {
-  /* "OUR SERVICES" heading */
-}
-
 .about-services ul {
-  list-style-position: inside;
+  list-style-position: inside; /* Position the list item markers inside the content flow */
   padding: 0;
 }
 
-.about-services li {
-  /* Each service list item */
-}
-
-.about-services strong {
-  /* "We Buy", "We Fix", and "We Sell" labels */
+.about-services .service-name {
+  font-weight: 700;
 }
 
 .about-mission {
   font-family: "Orbitron", sans-serif;
   text-align: center;
-}
-
-.about-mission h2 {
-  /* "OUR MISSION" heading */
-}
-
-.about-mission p {
-  /* Mission paragraph */
 }
 
 .about-image {
@@ -468,18 +452,6 @@ global-footer footer nav a {
   font-size: 1.1rem;
 }
 
-main > h1 {
-  /* Contact page "Contact Us" heading */
-}
-
-main > p {
-  /* Introductory contact text paragraphs */
-}
-
-.contact-section {
-  /* Contact form section */
-}
-
 .contact-image {
   width: 100%;
   max-width: 100%;
@@ -498,22 +470,10 @@ main > p {
   font-size: 1.1rem;
 }
 
-.form-group {
-  /* Shared target for name, email, and message field groups */
-}
-
-.form-group label {
-  /* Name, Email, and Message labels */
-}
-
 #name,
-#email,
+#email, /* Add the shared input and textarea styles here. */
 #message {
   text-align: left;
-}
-
-#name {
-  /* Name text input */
 }
 
 #email {
@@ -529,14 +489,8 @@ main > p {
 }
 
 .form-group label[for="message"] {
-  display: block;
+  display: block; /* Make the label for the message textarea a block-level element */
   text-align: center;
-}
-
-#name:focus,
-#email:focus,
-#message:focus {
-  /* Contact field focus state */
 }
 
 .contact-form button,
@@ -544,19 +498,37 @@ main > p {
   margin-bottom: 24px;
 }
 
-.contact-form button:hover,
-.contact-form button:focus {
-  /* Submit button hover/focus states */
-}
-
-
 /* ---------- Responsive layouts ---------- */
 
-@media (max-width: 768px) {
+@media (max-width: 768px) { /* For screens with a maximum width of 768 pixels */ /* MANY CHANGES OUT OF OCD TIME SPENT IN INSPECT*/
   .hero-welcome,
   .hero h1,
   .about-intro h1 {
     font-size: 2.56rem;
+  }
+
+  .atari-product-heading,
+  .galaga-product-heading,
+  .controller-product-heading {
+    font-size: 3.2rem;
+  }
+
+  .main-content > h1 {
+    font-size: 2.64rem;
+  }
+
+  .product-grid {
+    padding: 1rem;
+  }
+
+  .product-card1,
+  .product-card2,
+  .product-card3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .product-info {
+    grid-template-rows: auto auto auto;
   }
 
   .services-intro h2,
@@ -590,11 +562,21 @@ main > p {
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 480px) { /* For screens with a maximum width of 480 pixels */
   .hero-welcome,
   .hero h1,
   .about-intro h1 {
     font-size: 2.2rem;
+  }
+
+  .atari-product-heading,
+  .galaga-product-heading,
+  .controller-product-heading {
+    font-size: 2.6rem;
+  }
+
+  .main-content > h1 {
+    font-size: 2.25rem;
   }
 
   .services-intro h2,
@@ -602,6 +584,26 @@ main > p {
   .service-fix h2,
   .service-sell h2 {
     font-size: 1.65rem;
+  }
+
+  .product-grid {
+    padding: 0.75rem;
+  }
+
+  .product-card1,
+  .product-card2,
+  .product-card3 {
+    gap: 1rem;
+  }
+
+  .product-title1,
+  .product-title2,
+  .product-title3 {
+    font-size: 1.15rem;
+  }
+
+  .product-description {
+    font-size: 1.25rem;
   }
 
   global-header .navbar {
@@ -619,7 +621,7 @@ main > p {
   }
 }
 
-@media (min-width: 2560px) {
+@media (min-width: 2560px) { /* For screens with a minimum width of 2560 pixels */
   html {
     font-size: 20px;
   }
