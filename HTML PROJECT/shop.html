@@ -4,7 +4,7 @@
 <!--(SHOP PAGE HTML)-->
 
 
-<!--Start of meta data -------------------------------------------------------------------------------->
+<!-- Start of metadata -->
 
 <head>
 
@@ -13,6 +13,12 @@
 <title>Retro Rewind Shop</title> <!--TITLE-->
 <meta name="description" content="Retro Rewind Product SHOP Website"> <!--DESCRIPTION-->
 <meta name="robots" content="noindex, nofollow"> <!--NO IN NOFOLLOW-->
+<link rel="stylesheet" href="css/style.css">
+
+<!--FONTS (MAY NOT USE ALL)-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Bungee&family=Monoton&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
 
 <!--LINK TO HEADER AND FOOTER SCRIPTS, THIS WILL BE INSERTED INTO ANYWHERE THERE IS AN HTML-->
 <script src="header.js" defer></script>
@@ -20,58 +26,93 @@
 
 </head>
 
-<!--End of meta data -------------------------------------------------------------------------------->
+<!-- End of metadata -->
 
 <body>
 
-<!--UNIVERSAL SITE NAVBAR HEADER FOR MY PROJECT------------------------------------------------------>
+<!-- Universal site navbar header -->
 
   <global-header></global-header>
 
-  <!-- NEW ELEMENTS PAST THIS POINT --------------------------------------------------------------------->
+  <!-- Main page content begins here -->
 
  <main class="main-content">
       <h1>TAKE A LOOK AT OUR CURRENT SELECTION:</h1>
 
-      <section class="product-grid"> <!-- Product Grid Section Target -->
+      <div class="product-grid">
         <!-- Product 1 -->
         <div class="product-item1">
-          <h2 class="product-title1">Atari 7800</h2> <!-- Product Title is outside the box -->
-          <article class="product-card1"> <!-- Product Card BOX -->
-            <a href="p1.html" class="atari7800-link">
-              <img src="img\Atari_7800_with_cartridge_and_controller.jpg" alt="Atari 7800">
+          <article class="product-card1"> <!-- ATARI GOES HERE name, description, price,img -->
+            <div class="product-info">
+              <div class="product-info-box">
+                <span class="product-label">Product Name</span>
+                <h2 class="product-title1">Atari 7800</h2>
+              </div>
+              <div class="product-info-box product-description-box">
+                <span class="product-label">Description</span>
+                <p>The Atari 7800 is a classic home console, backward compatible with Atari 2600 games and known for its library of retro favorites.</p>
+              </div>
+              <div class="product-info-box product-price-box">
+                <span class="product-label">Price</span>
+                <span class="price-tag">$150</span>
+              </div>
+            </div>
+            <a href="p1.html" class="atari7800-link product-image-link">
+              <img src="img/Atari_7800_with_cartridge_and_controller.jpg" alt="Atari 7800">
             </a>
-            <span class="price-tag">$150</span> <!-- PRICE TAG -->
           </article>
         </div>
 
         <!-- Product 2 -->
-        <div class="product-item2"> 
-          <h2 class="product-title2">Galaga 7800</h2> <!-- Product Title is outside the box -->
-          <article class="product-card2"> <!-- Product Card BOX -->
-            <a href="p2.html" class="Galaga-link">
-              <img src="img\galaga_game.avif" alt="Galaga 7800">
+        <div class="product-item2">
+          <article class="product-card2"> <!-- GALAGA GOES HERE name, description, price,img -->
+            <div class="product-info">
+              <div class="product-info-box">
+                <span class="product-label">Product Name</span>
+                <h2 class="product-title2">Galaga 7800</h2>
+              </div>
+              <div class="product-info-box product-description-box">
+                <span class="product-label">Description</span>
+                <p>Play the classic arcade shooter Galaga on Atari 7800, with iconic gameplay and enhanced graphics and sound.</p>
+              </div>
+              <div class="product-info-box product-price-box">
+                <span class="product-label">Price</span>
+                <span class="price-tag">$50</span>
+              </div>
+            </div>
+            <a href="p2.html" class="Galaga-link product-image-link">
+              <img src="img/galaga_game.avif" alt="Galaga 7800">
             </a>
-            <span class="price-tag">$50</span> <!--PRICE TAG -->
           </article>
         </div>
 
         <!-- Product 3 -->
         <div class="product-item3">
-          <h2 class="product-title3">CX40 Wireless Atari Controller</h2> <!-- Product Title is outside the box -->
-          <article class="product-card3"> <!-- Product Card BOX -->
-            <a href="p3.html" class="CX40-link">
-              <img src="img\CX40_-Wireless-Product-1-animation.jpg" alt="CX40 Wireless Atari Controller">
+          <article class="product-card3"> <!-- CX40 WIRELESS ATARI CONTROLLER GOES HERE name, description, price,img -->
+            <div class="product-info">
+              <div class="product-info-box">
+                <span class="product-label">Product Name</span>
+                <h2 class="product-title3">CX40 Wireless Atari Controller</h2>
+              </div>
+              <div class="product-info-box product-description-box">
+                <span class="product-label">Description</span>
+                <p>The CX40 Wireless Controller offers a comfortable grip and responsive buttons for an immersive Atari 7800 experience.</p>
+              </div>
+              <div class="product-info-box product-price-box">
+                <span class="product-label">Price</span>
+                <span class="price-tag">$40</span>
+              </div>
+            </div>
+            <a href="p3.html" class="CX40-link product-image-link">
+              <img src="img/CX40_-Wireless-Product-1-animation.jpg" alt="CX40 Wireless Atari Controller">
             </a>
-            <span class="price-tag">$40</span> <!--PRICE TAG -->
           </article>
         </div>
-      </section>
+      </div>
     </main>
 
- <!--UNIVERSAL SITE FOOTER FOR MY PROJECT------------------------------------------------------>
+ <!-- Universal site footer -->
     <global-footer></global-footer>
-    <!---->
 
 </body>
 
